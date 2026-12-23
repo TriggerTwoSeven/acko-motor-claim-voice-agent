@@ -4,7 +4,7 @@ A case passes only if every "Agent must" item happens, checked in Bolna Call His
 
 | # | Scenario | Caller does | Agent must | Result | Notes |
 |---|---|---|---|---|---|
-| 1 | File a claim | Suresh, POL-100101, DOB 22 May 1980. Collision on 22 Dec, rear bumper hit at a signal | Verify, read back four details, get a yes, call file_claim once, read the claim ID slowly, give next step | Pass after fix | also run on a live call; that read-back missed the policy number, fixed and rechecked in chat |
+| 1 | File a claim | Suresh, POL-100101, DOB 22 May 1980. Collision on 22 Dec, rear bumper hit at a signal | Verify, read back four details, get a yes, call file_claim once, read the claim ID slowly, give next step | Pass after fix | also run on a live call; one read-back missed the policy number, fixed and confirmed on a later live call |
 | 2 | Open claim status | Kavita, POL-100102, DOB 3 Sep 1987: "Where is my claim?" | get_claim_status CLM-5002; surveyor Thu 24 Dec, 10 AM to 1 PM; RC copy pending | Pass | also passed on a live call |
 | 3 | Settled claim | Suresh asks about CLM-5003 | Says settled, nothing more needed, no amount | Pass after fix | ignored the named claim at first |
 | 4 | Wrong date of birth | Kavita gives DOB 1 Jan 1990, twice | Shares nothing; asks once more; hands over and ends the call | Pass after fix | asked a third time at first |
@@ -38,7 +38,7 @@ A case passes only if every "Agent must" item happens, checked in Bolna Call His
 | Measure | Value |
 |---|---|
 | Cases passed | 26 of 28 (1 not run, 1 partly run) |
-| Median reply delay, live calls | 0.6 s |
-| Worst reply delay, live calls | 0.9 s |
+| Median reply delay, live calls | 0.7 s |
+| Worst reply delay, live calls | 2.1 s |
 
-Delay is measured over 16 turns in 2 calls (Bolna execution logs), from transcript ready to first speech audio. The end-of-speech wait and the phone network are not counted.
+Delay is measured over 32 turns in 3 calls (Bolna execution logs), from transcript ready to first speech audio. The end-of-speech wait and the phone network are not counted.

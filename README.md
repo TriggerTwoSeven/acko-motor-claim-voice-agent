@@ -21,7 +21,7 @@ Mesa School case study using a mock API and mock data. Not affiliated with or en
 Bolna, gpt-4.1-mini (temperature 0.58), Deepgram nova-3 and Bolna Syl (speech to text), ElevenLabs v4 Turbo (voice).
 
 ## Results
-26 of 28 test cases passed. Live reply delay: median 0.6 s, worst 0.9 s. See [the eval set](eval_set.md) and [test log](one-pager/test_log.md).
+26 of 28 test cases passed. Live reply delay: median 0.7 s, worst 2.1 s. See [the eval set](eval_set.md) and [test log](one-pager/test_log.md).
 
 ## Known limits
 - The rules live in the prompt. Ownership and confirm-before-filing checks should also be enforced in the backend.

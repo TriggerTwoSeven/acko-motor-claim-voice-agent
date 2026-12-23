@@ -18,6 +18,8 @@
 | Claim status, switching to Hindi (1 min 48 s) | Verified, correct status, no amount promised. On the third push about money the agent handed over and ended the call |
 | New claim, flood (2 min 11 s) | Filed after a yes, claim number read out, off-topic questions declined. The read-back left out the policy number |
 
-The read-back was fixed after the second call and rechecked in text chat.
+| New claim on a web call (3 min 14 s) | Unknown policy handled, verified on retry, read back with the policy number, filed after a yes, claim number repeated on request, off-topic question declined |
+
+The read-back was fixed after the second call, rechecked in text chat and confirmed on the web call.
 
 Claim numbers come from the mock API.
