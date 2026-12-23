@@ -4,6 +4,8 @@ A voice agent on Bolna that verifies a caller, then registers a motor claim or r
 
 Mesa School case study using a mock API and mock data. Not affiliated with or endorsed by Acko.
 
+**[Try a web call](https://triggertwoseven.github.io/acko-motor-claim-voice-agent/)**
+
 ## Call flow
 1. Greet, ask for policy number and date of birth, call `verify_policy`.
 2. New claim: date, damage type, what happened, read back, clear yes, call `file_claim`, read the claim number slowly.
